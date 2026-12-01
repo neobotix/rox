@@ -492,7 +492,7 @@ def generate_launch_description():
         )
 
     declare_nbx_log_bridge_enable_cmd = DeclareLaunchArgument(
-            'nbx_log_bridge_enable', default_value='True',
+            'nbx_log_bridge_enable', default_value='False',
             description='Launch the NBX Lemma log bridge - Options: True/False'
         )
 
